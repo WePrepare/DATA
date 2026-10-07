@@ -1,0 +1,170 @@
+SIGMOID | Sigmoid is hiring B.Tech 2027 pob Role DE Intern + SDE Trainee
+
+Home
+Companies
+Jobs
+Profile
+Tracker
+Chat
+Survey
+Requests
+Calendar
+Notice
+Policy
+back to jobs
+
+SIGMOID
+
+View company
+Closed For Applications
+Sigmoid is hiring B.Tech 2027 pob Role DE Intern + SDE Trainee
+Bangalore
+: DE Intern + SDE Trainee
+Core
+Intern + Full Time
+On Campus
+Female & Male
+2027
+Criteria
+Questions
+1,349
+Applicants
+
+Pipeline details unavailable
+
+₹8,00,000
+CTC
+
+Per Year
+
+₹25,000
+Internship Stipend
+
+Per Month
+
+Expired
+Apply by
+
+16 Jul '26 by 1:00 PM
+
+—
+Date of visit
+
+Last modified by v_nivin on Jul 17, 26, 10:38 AM and Created by k_manjunatha on Jul 15, 26, 10:23 AM
+
+Notices
+Hiring Process
+1
+Application Screening
+Upcoming
+Yet To Start
+2
+Pre Placement Talk
+Upcoming
+Yet To Start
+3
+Test
+Upcoming
+Yet To Start
+4
+Technical Interview
+Upcoming
+Yet To Start
+5
+HR Interview
+Upcoming
+Yet To Start
+About the Job
+
+Post-Training Opportunities: Data Engineering Track ● Design, build, and maintain scalable data pipelines and ETL/ELT processes ● Work with big data technologies and cloud platforms (AWS, GCP, Azure) to process and transform large datasets ● Implement data quality frameworks and monitoring systems ● Collaborate with data scientists and analysts to support analytics and AI/ML initiatives ● Optimize data storage solutions and ensure data governance and compliance ● Build and maintain AI/ML feature stores and vector databases to support large-scale model serving ● Design and operationalize LLM data pipelines — including ingestion, chunking, embedding generation, and retrieval-augmented generation (RAG) workflows ● Integrate AI orchestration frameworks with AI operators into data workflows ● Apply Generative AI tools (e.g., OpenAI API, Amazon Bedrock, Vertex AI) to automate data transformation, enrichment, and classification tasks Software Engineering Track ● Develop web applications, mobile apps, and enterprise software solutions ● Build APIs, microservices, and distributed systems ● Work on frontend and backend development using modern frameworks ● Implement CI/CD pipelines and DevOps practices ● Contribute to product architecture and technical decision-making ● Design and develop AI-powered product features, including chatbots, intelligent search, recommendation engines, and natural language interfaces using LLM APIs ● Develop secure and scalable backend services for AI model inference, including API gateway integration, rate limiting, caching, and model routing strategies ● Work with multimodal AI capabilities (vision, speech, document understanding) to build enriched user experiences and intelligent automation workflows Note: While the primary focus of this role will be on Data Engineering & AI, candidates may also have opportunities to contribute to Software Engineering initiatives based on business requirements and the training and skills they acquire.
+
+Job Tags
+Data Science
+Job Role
+
+: DE Intern + SDE Trainee
+
+Job & Internship Details
+
+JOB
+
+Start date
+—
+Min hires
+—
+Expected offers
+—
+
+INTERNSHIP
+
+Mode
+—
+Start date
+—
+Duration
+6 Months
+Season
+—
+Skills Required
+Data Engineering
+Etl
+Big Data Technologies
+Cloud Platforms
+AWS
+GCP
+Azure
+Ai/ml
+Dataops
+Data Structures
+Algorithms
+SQL
+Python
+Java
+JavaScript
+C++
+Scala
+Apis
+Api Gateway
+Ci/cd
+Devops
+Git
+Ai Orchestration
+Generative Ai
+Llm Apis
+Multimodal Ai
+Natural Language Processing
+Data Pipelines
+Data Governance
+Data Quality Frameworks
+Monitoring Systems
+Analytics
+Data Visualization
+More Requirements
+Bond Details
+Duration - 6 months + 2 years (including the internship period)
+Please note that a 2 year 6 months - service bond will be applicable to the selected candidates, considering the company’s investment of ₹2,00,000 towards their training and development. In case a candidate voluntarily discontinues employment before completing the 2-year term, they will be liable to reimburse ₹2,00,000 to the company.
+Who Can Apply
+Eligibility Criteria:
+● Open to candidates from circuit branches (e.g., Computer Science, Information Technology, Electronics, Electrical, etc.).
+● Minimum CGPA of 7.0 or above.
+● No active academic backlogs at the time of application.
+About SIGMOID
+
+: Sigmoid is a leading data engineering and AI solutions company that helps enterprises transform complex data into actionable insights. Combining deep expertise in data engineering, AI, and cloud technologies, Sigmoid partners with global Fortune 500 companies across industries such as CPG, retail, and technology to drive digital transformation at scale.
+
+
+
+
+Our solutions enable organizations to build robust data pipelines, deploy advanced machine learning models, and accelerate decision-making through real-time analytics. Headquartered in the U.S. with delivery centers in India, Sigmoid has been recognized among the fastest-growing technology companies and featured in several industry reports for its innovative data capabilities and customer success stories.
+
+Website
+sigmoid.com
+Attachments
+SIGMOID _ DE Intern + SDE Trainee JD (2027) (1) (1).pdf
+Download
+
+Not eligible reason
+
+You are already holding a job offer(s) in the placement policy category: 'Core', which prevents you from applying for this job placement category: 'Core'. For more information, please refer to the Policies tab or contact the placement team. You have passed the job application time, for more details please contact the placement team. The apply-by date and time for this job have passed. For more details, please contact your placement team.
+
+Job chat

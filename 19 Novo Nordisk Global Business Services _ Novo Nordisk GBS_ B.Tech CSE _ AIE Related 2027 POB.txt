@@ -1,0 +1,205 @@
+Novo Nordisk Global Business Services | Novo Nordisk GBS: B.Tech CSE & AIE Related 2027 POB
+
+Home
+Companies
+Jobs
+Profile
+Tracker
+Chat
+Survey
+Requests
+Calendar
+Notice
+Policy
+back to jobs
+
+Novo Nordisk Global Business Services
+
+View company
+Closed For Applications
+Novo Nordisk GBS: B.Tech CSE & AIE Related 2027 POB
+Bangalore
+AI Intern
+Core
+Regular Intern
+On Campus
+Female & Male
+2027
+Criteria
+Questions
+828
+Applicants
+
+Pipeline details unavailable
+
+₹40,000
+Stipend
+
+Per Month
+
+Expired
+Apply by
+
+24 Aug '26 by 9:00 AM
+
+—
+Date of visit
+
+Last modified by anaghasuresh on Aug 24, 26, 11:26 AM and Created by anaghasuresh on Aug 22, 26, 12:56 PM
+
+Notices
+Hiring Process
+1
+Application Screening
+Pending
+Yet To Start
+About the Job
+
+Title : AI Intern
+
+Team: Commercial Analytics, Operations GBS
+
+Location: Novo Nordisk Global Business Services (GBS) India, Bangalore
+
+Duration: 6-8 months
+
+ 
+
+Explore the intersection of artificial intelligence and commercial strategy and see your models drive real decisions that reach patients around the world.
+
+
+
+
+Your new role
+
+As an AI Intern, you'll work at the cutting edge of traditional and generative AI, translating business challenges into scalable solutions that shape how Novo Nordisk brings its portfolio to market. This is a 6–8-month full-time internship where you'll gain hands-on experience across the full AI lifecycle from data preparation to deployment.
+
+
+
+
+Your responsibilities will include:
+
+Building and evaluating machine learning models for commercial use cases, including predictive modelling, forecasting, segmentation, and feature engineering
+
+Developing Generative AI solutions using large language models (LLMs), Retrieval-Augmented Generation (RAG) frameworks, and AI agents
+
+Performing data preparation, feature engineering, model training, and validation to ensure robust and reliable outputs
+
+Collaborating with business stakeholders to translate complex problems into AI-driven insights and actionable recommendations
+
+Documenting solutions and supporting proofs of concept, pilots, and innovation initiatives across the organisation
+
+Being proactive in identifying opportunities within existing processes and recommending new ways to drive development through AI
+
+ 
+
+Your new department
+
+Commercial Analytics - Operations GBS team leverages data science, AI, and advanced analytics to generate insights that power commercial decision-making at scale. You will join a collaborative, technically skilled team that values curiosity, experimentation, and turning innovative ideas into tangible business outcomes.
+
+
+
+
+Your skills & qualifications
+
+We're looking for someone with genuine curiosity, a strong problem-solving mindset, and a passion for applying AI responsibly to real-world challenges. You'll bring with you:
+
+Currently pursuing or recently completed a degree in Computer Science, Data Science, Artificial Intelligence, Statistics, or a related field
+
+Strong knowledge of Python, machine learning fundamentals, SQL, and data analytics
+
+Familiarity with libraries and tools such as Pandas, Scikit-learn, and cloud-based AI platforms
+
+Exposure to LLMs, prompt engineering, LangChain, Semantic Kernel, Azure/AWS, or similar technologies is an advantage
+
+Effective communication skills and a business mindset — the ability to explain technical outputs to non-technical stakeholders
+
+ 
+
+Working at Novo Nordisk
+
+Every day we seek the solutions that defeat serious chronic diseases. To do this, we approach our work with determination, constant curiosity and a commitment to finding better ways forward. For over 100 years, this dedication has driven us to build a company focused on lasting change for long-term health. One where diverse thinking, shared purpose and mutual respect come together to create extraordinary results. When you join us, you're not just starting an internship you're becoming part of a story that spans generations, with real opportunities to grow if you're willing to reach for them.
+
+ 
+
+What we offer
+
+This internship gives you the chance to work with leading experts in AI and commercial strategy within one of the world's most impactful healthcare companies. You'll gain exposure to cutting-edge technologies, build a professional network across functions, and see how your work connects directly to improving the lives of patients worldwide.
+
+
+
+
+We commit to an inclusive recruitment process and equality of opportunity for all our job applicants.
+
+Job Role
+
+AI Intern
+
+Job & Internship Details
+
+JOB
+
+Start date
+—
+Min hires
+—
+Expected offers
+—
+
+INTERNSHIP
+
+Mode
+Bangalore
+Start date
+—
+Duration
+—
+Season
+—
+Skills Required
+Ai Agents
+Ai Driven
+Ai Driven Insights
+Artificial Intelligence
+Ai Lifecycle
+Ai Platforms
+Analytics
+Building
+Cloud Computing
+Data Analysis
+Data Preparation
+Data Science
+Developing
+Deployment
+Generative
+Generative Ai
+Large Language Models
+Rag
+Feature Engineering
+Machine Learning
+Predictive Modeling
+Forecasting
+Segmentation
+About Novo Nordisk Global Business Services
+
+We’re not your typical healthcare company. In a modern world of quick fixes, we focus on solutions to defeat serious chronic disease and create long-term health.
+
+
+
+
+Our unordinary mindset is at the heart of everything we do. We seek out new ideas and put people first as we push the boundaries of science, make healthcare more accessible, and work to treat, prevent, and even cure diseases that affect millions of lives. Because we believe it takes an unordinary approach to drive real, lasting change in health.
+
+
+
+
+Founded in Denmark in 1923, today we employ more than 69,000 people in 80 offices around the world – all united by our bold purpose to drive change to defeat serious chronic diseases.
+
+Website
+novonordisk.com
+
+Application submitted
+
+You have already applied for this job position, please refer job applied page in your profile You have already applied to this job. Track progress from your job tracker.
+
+Download attached resume
+Job chat

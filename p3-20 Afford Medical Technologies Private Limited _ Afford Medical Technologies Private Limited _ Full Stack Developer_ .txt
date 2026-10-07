@@ -1,0 +1,163 @@
+Afford Medical Technologies Private Limited | Afford Medical Technologies Private Limited | Full Stack Developer| B Tech, M Tech and MCA 2027 ||
+
+Home
+Companies
+Jobs
+Profile
+Tracker
+Chat
+Survey
+Requests
+Calendar
+Notice
+Policy
+back to jobs
+
+Afford Medical Technologies Private Limited
+
+View company
+In Progress
+Afford Medical Technologies Private Limited | Full Stack Developer| B Tech, M Tech and MCA 2027 ||
+Hyderabad
+Full Stack Developer
+Core
+Full Time
+On Campus
+2027
+Criteria
+Questions
+903
+Applicants
+
+Pipeline details unavailable
+
+₹0 – ₹13,00,000
+CTC
+
+Per Year
+
+Expired
+Apply by
+
+22 Apr '26 by 2:30 PM
+
+—
+Date of visit
+
+Last modified by anaghasuresh on May 8, 26, 11:20 AM and Created by anaghasuresh on Apr 20, 26, 5:19 PM
+
+Notices
+Hiring Process
+1
+Pre Placement Talk
+Upcoming
+Yet To Start
+2
+Online Test
+Upcoming
+Yet To Start
+3
+Technical Interview
+Upcoming
+Yet To Start
+4
+HR Interview
+Upcoming
+Yet To Start
+About the Job
+Responsibilities
+Develop robust and scalable products using Go Lang, ReactJS and NextJS harnessing its features and adaptability.
+Create backend platform elements capable of handling high throughput and achieving low latency.
+Collaborate in a dynamic environment to ensure timely delivery of tasks.
+Demonstrate a keen drive to make a programmer's impact, coupled with a desire to learn and engage with new technology stacks.
+Required Skills
+Proficiency in constructing and expanding robust backend services
+Previous practical involvement in developing scalable web applications using GoLang, ReactJS and NextJS.
+Familiarity with Agile methodology
+Competence in version control systems such as Git
+Proficiency in Dockerization, Kubernetes, CI/CD
+Knowledge of MS Azure or similar cloud platforms (AWS/GCP)
+Understanding of SQL databases and proficiency in writing SQL queries
+Experience in designing RESTful, scalable, and highly responsive APIs
+Familiarity with testing frameworks
+Experience in Caching and utilising Redis
+Preferred Skills
+Previous involvement in E-Commerce or related fields
+Ability to conceptualise and craft UI/UX interfaces with a keen design sense
+Deep comprehension of Microservices architectures
+
+Location: Hyderabad
+
+
+
+
+Job Role
+
+Full Stack Developer
+
+Job & Internship Details
+
+JOB
+
+Start date
+—
+Min hires
+—
+Expected offers
+—
+
+INTERNSHIP
+
+Mode
+—
+Start date
+—
+Duration
+—
+Season
+—
+Skills Required
+Backend
+Web Applications
+Golang
+React
+Nextjs
+Agile Methodology
+Git
+Dockerization
+Kubernetes
+Ci/cd
+Cloud Platforms
+Ms Azure
+AWS
+GCP
+SQL
+Sql Queries
+Apis
+Restful Apis
+Caching
+Redis
+Microservices
+Ui/ux Design
+Testing Frameworks
+High Throughput
+Low Latency
+Scalable Products
+Dynamic Environment
+Impact Driven
+Desire To Learn
+About Afford Medical Technologies Private Limited
+
+Located in Hyderabad, Telangana, India, Afford Medical Technologies Pvt. Ltd. is a versatile provider of wide range of medical equipment and other products which include Activated Clotting Time Machine, Anesthesia Workstation Machine, Blood Gas Analyzer, Cardiac Monitor, Cardiopulmonary Bypass Machine, Hospital Furniture and much more. With the support of skilled human resources, the company is able to fulfill the massive demands of customers at most reasonable prices. The company ensures timely delivery, quality assured product range, clear business dealings and ethical business strategies which make it the preferred choice among others.
+
+Website
+affordmed.co.in
+Attachments
+Full Stack Developer JD.pdf
+Download
+
+Not eligible reason
+
+You are already holding a job offer(s) in the placement policy category: 'Core', which prevents you from applying for this job placement category: 'Core'. For more information, please refer to the Policies tab or contact the placement team. You have passed the job application time, for more details please contact the placement team. The apply-by date and time for this job have passed. For more details, please contact your placement team.
+
+Job chat

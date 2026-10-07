@@ -1,0 +1,175 @@
+New Space Research Technologies | New Space Research Technologies: B.Tech & M.Tech 2027 POB
+
+Home
+Companies
+Jobs
+Profile
+Tracker
+Chat
+Survey
+Requests
+Calendar
+Notice
+Policy
+back to jobs
+
+New Space Research Technologies
+
+View company
+Closed For Applications
+New Space Research Technologies: B.Tech & M.Tech 2027 POB
+GV Towers, Sahakar Nagar, Bangalore
+CVML Intern
+Core
+Intern Leads to Full Time
+On Campus
+Female & Male
+2027
+Criteria
+Questions
+1,645
+Applicants
+
+Pipeline details unavailable
+
+₹7,00,000
+CTC
+
+Per Year
+
+₹15,000 – ₹20,000
+Internship Stipend
+
+Per Month
+
+Expired
+Apply by
+
+6 Aug '26 by 12:30 PM
+
+—
+Date of visit
+
+Last modified by anaghasuresh on Aug 6, 26, 11:31 AM and Created by anaghasuresh on Aug 4, 26, 4:38 PM
+
+Notices
+Hiring Process
+1
+Application Screening
+Pending
+Yet To Start
+About the Job
+
+Roles and Responsibilities:
+
+Embedded Software Development: Design and develop C/C++ applications for embedded
+
+processing subsystems (ARM-based or MicroBlaze), which may include Bare-Metal, RTOS, or
+
+Linux environments (peta linux).
+
+Software-Driver development for Microprocessor based design using C/C++
+
+Python, TCL scripting
+
+Hardware/Software Integration: Collaborate with hardware engineers to integrate the
+
+software with the Programmable Logic (PL) design using , Vitis /SDK flow understanding,
+
+Understanding for ARM processor Architecture. FPGA Skills Mandator
+
+
+
+
+Roles and Responsibilities:
+
+• Working and hands-on experience on Machine Learning, Computer Vision Applications
+
+and optimisation on edge hardware
+
+Job Role
+
+CVML Intern
+
+FPGA Intern
+
+Job & Internship Details
+
+JOB
+
+Start date
+—
+Min hires
+—
+Expected offers
+—
+
+INTERNSHIP
+
+Mode
+—
+Start date
+—
+Duration
+—
+Season
+—
+Skills Required
+C/c++
+Python
+Tcl Scripting
+Embedded Software
+Rtos
+Linux
+Vitis
+Arm Processor
+Fpga
+Hardware/software Integration
+Machine Learning
+Computer Vision
+Edge Deployment
+Cuda
+Git
+Device Tree
+Linux Kernel
+U Boot
+Gstreamer
+Communication Protocols
+Uart
+Spi
+I2c
+Can
+Ethernet
+Object Detection
+Object Tracking
+State Estimation
+Ros Framework
+Sensors
+Monocular Camera
+Stereo Camera
+Lidar
+Radar
+Imu
+Pytorch
+Tensorflow
+Jax
+Opencv
+Nvidia Jetson
+About New Space Research Technologies
+
+India's fastest growing Aerospace & Defence R&D company. NRT's vision is to be a leader in creating Unmanned Aerospace Systems for the global market from India.
+
+Website
+newspace.co.in
+Attachments
+Intern - FPGA.pdf
+Download
+Intern - CVML.pdf
+Download
+
+Application submitted
+
+You have already applied for this job position, please refer job applied page in your profile You have already applied to this job. Track progress from your job tracker.
+
+Download attached resume
+Job chat

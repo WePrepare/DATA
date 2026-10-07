@@ -1,0 +1,231 @@
+HyperVerge | HyperVerge : B.Tech 2026 & 2027 POB
+
+Home
+Companies
+Jobs
+Profile
+Tracker
+Chat
+Survey
+Requests
+Calendar
+Notice
+Policy
+back to jobs
+
+HyperVerge
+
+View company
+Closed For Applications
+HyperVerge : B.Tech 2026 & 2027 POB
+Bengaluru
+Machine Learning Engineer Intern
+Dream
+Intern Leads to Full Time
+On Campus
+Female & Male
+2026, 2027
+Criteria
+Questions
+2,522
+Applicants
+
+Pipeline details unavailable
+
+₹14,00,000 – ₹18,00,000
+CTC
+
+Per Year
+
+₹45,000
+Internship Stipend
+
+Per Month
+
+Expired
+Apply by
+
+24 Jul '26 by 8:00 AM
+
+—
+Date of visit
+
+Last modified by v_nivin on Aug 11, 26, 11:07 AM and Created by Amritha Senan on Jul 22, 26, 3:06 PM
+
+Notices
+Hiring Process
+1
+Application Screening
+Pending
+Yet To Start
+About the Job
+
+Greetings from HyperVerge!
+
+We're excited to invite your students to apply for our Machine Learning Engineer (MLE) Internship 2026.
+
+About HyperVerge
+[www.hyperverge.co]HyperVerge is an AI company founded out of IIT Madras, building deep learning and computer vision technology that powers digital identity verification, onboarding, and fraud prevention for banks, fintechs, governments, and enterprises across the globe.
+
+Today, our AI has processed over 2 billion identity verifications across India, Southeast Asia, the Middle East, Africa, and the United States. Every day, our systems help millions of users securely onboard, verify their identity, and access digital services within seconds.
+
+At HyperVerge, machine learning isn't a research exercise—it's at the heart of our products. Our engineers build and deploy large-scale AI systems across computer vision, document intelligence, facial authentication, liveness detection, fraud prevention, and multimodal AI, solving challenging real-world problems at production scale.
+
+Why students choose HyperVerge
+
+Work on production AI from day one – Build and improve deep learning systems that power real customer use cases across global markets.
+
+Learn from experienced ML engineers – Collaborate with a team solving complex computer vision and AI challenges every day.
+
+No academic filters – Branch limitations. We believe great engineers can come from any discipline, and we hire for problem-solving ability, curiosity, and engineering potential.
+
+A pathway to full-time opportunities – High-performing interns will be considered for full-time Machine Learning Engineer roles.
+
+Role Details
+
+
+
+Role
+
+	
+
+Machine Learning Engineer Intern
+
+
+
+
+Location
+
+	
+
+Bengaluru (Onsite)
+
+
+
+
+Eligibility
+
+	
+
+2026 & 2027 Graduating Batches • All Branches
+
+
+
+
+Duration
+
+	
+
+6 months (2026 graduates) • 10–12 months (2027/pre-final year students)
+
+
+
+
+Stipend
+
+	
+
+₹45,000/month + Meals (Monday–Friday)
+
+
+
+
+Full-Time Conversion
+
+	
+
+₹14–18 LPA (based on performance)
+
+
+
+
+Joining
+
+	
+
+Immediate
+
+We would greatly appreciate your support in sharing this opportunity with your students. A few important points to note:
+
+Fast hiring process: As this is a virtual hiring drive, we plan to complete the entire recruitment process—including assessments, interviews, and offers—within two weeks.
+
+Application Form: 
+
+As this is a virtual hiring process, we aim to complete the entire recruitment cycle—including assessments, interviews, and offers—within the next two weeks. We would appreciate your support in encouraging interested students to apply before the application deadline and ensuring timely participation throughout the process.
+
+Job Role
+
+Machine Learning Engineer Intern
+
+Job & Internship Details
+
+JOB
+
+Start date
+—
+Min hires
+—
+Expected offers
+—
+
+INTERNSHIP
+
+Mode
+—
+Start date
+—
+Duration
+—
+Season
+—
+Skills Required
+Python
+Deep Learning
+Machine Learning
+Pytorch
+Tensorflow
+Jax
+Transformer
+Computer Vision
+Multimodal
+Ocr
+Image Forgery Detection
+Identity Verification
+Financial Risk
+Data Augmentation
+Evaluation Benchmarks
+Synthetic Data
+Model Fine Tuning
+Lora
+Preference Alignment
+Distributed Training
+Cuda Optimization
+Evaluation Benchmarking
+Model Deployment
+Research Papers
+Open Source Contributions
+Git
+Hugging Face
+Multimodal Models
+Model Optimization
+About HyperVerge
+
+HyperVerge is a fast-growing AI company started by IITians with presence in Palo Alto, Irving, Bangalore and Ho Chi Minh. Leading Consumer Lenders, Telcos, Financial Services, Gaming and Crypto companies use HyperVerge’s Fintech Platform for customer on-boarding, identity verification, fraud check and other services.
+
+
+
+
+We are now looking to scale adoption rapidly and dominate Vietnam, Indonesia, Philippines, Nigeria, Brazil and the US in the next 1 year. We are adding value by applying cutting-edge AI for customer onboarding via eKYC and saving costs by decoding identity frauds and forgery.
+
+Website
+hyperverge.co
+Attachments
+DLMLE Intern JD 2027.pdf
+Download
+
+Application submitted
+
+You have already applied for this job position, please refer job applied page in your profile You have already applied to this job. Track progress from your job tracker.
+
+Download attached resume
+Job chat

@@ -1,0 +1,171 @@
+SLB | SLB - Data Scientist -Intern
+
+Home
+Companies
+Jobs
+Profile
+Tracker
+Chat
+Survey
+Requests
+Calendar
+Notice
+Policy
+back to jobs
+
+SLB
+
+View company
+Closed For Applications
+SLB - Data Scientist -Intern
+Coimbatore
+Data Scientist
+Summer Intern
+Summer Intern
+On Campus
+Female & Male
+2027
+Criteria
+Questions
+861
+Applicants
+
+Pipeline details unavailable
+
+₹30,000
+Stipend
+
+Per Month
+
+Expired
+Apply by
+
+27 Mar '26 by 11:00 AM
+
+—
+Date of visit
+
+Last modified by R Maya on May 7, 26, 9:53 AM and Created by Ayush Kashyap on Mar 26, 26, 5:08 PM
+
+Notices
+Hiring Process
+1
+Basic Round
+Pending
+Yet To Start
+About the Job
+
+
+
+
+SLB IT Transformation team has an opening in Pune, Coimbatore for a Data Science Intern. The Data Scientist participates in the areas of data science, industrial analytics, data-driven prognostics, data mining, and machine learning. The candidate researches and assesses next-generation technologies for diagnostics & prognostics of machinery, data-driven modeling & forecasting and optimization of complex systems.
+
+
+
+
+Key responsibilities
+Take up new/ ongoing research & exploration projects within the team and help solve them
+Develop rapid prototypes and proofs of concept to help advance analytics product portfolio
+Collaborate with Cloud & Application team to design and deploy AI Solutions on cloud
+
+
+
+
+Qualifications and Requirements
+Aptitude to independently learn new technologies, prototype, and propose solutions
+Excellent programming skills (preferably Python)
+Good knowledge of Linear Algebra, Probability & Statistics
+Good knowledge of key Machine Learning & Deep Learning algorithms including GenAI
+Experience in a Unix/Linux environment for automating processes with shell scripting
+Basic Understanding of Cloud Computing & Application Development
+Behavioural Skills:
+Creativity and ability to formulate problems and solve them independently
+Highly collaborative work style
+Strong listening and communications skills
+Presenting & communicating information
+Result and quality focused
+
+
+
+
+Good to have:
+
+Experience on TensorFlow/ PyTorch for computer vision / speech / natural language processing applications.
+Experience working in Cloud, preferably Google Cloud Platform or Azure is a plus.
+Hands on experience of designing or building RESTful APIs is a plus
+Experience in web frontend development (with JavaScript, HTML5), frontend web frameworks (Angular)
+and backend web frameworks (Django, FastAPI) is a plus
+
+
+
+
+
+
+
+Job Role
+
+Data Scientist
+
+Job & Internship Details
+
+JOB
+
+Start date
+—
+Min hires
+—
+Expected offers
+—
+
+INTERNSHIP
+
+Mode
+—
+Start date
+—
+Duration
+3 Months
+Season
+—
+Skills Required
+Tensorflow
+Pytorch
+Computer Vision
+Speech Processing
+Natural Language Processing
+Cloud
+Google Cloud Platform
+Azure
+Restful Apis
+JavaScript
+Html5
+Angular
+Django
+Fastapi
+Python
+Linear Algebra
+Probability Statistics
+Machine Learning
+Deep Learning
+Genai
+Unix/linux
+Shell Scripting
+Data Science
+Data Mining
+Data Driven Modeling
+About SLB
+
+SLB is the world's leading provider of technology for reservoir characterization, drilling, production, and processing to the oil and gas industry. Working in more than 85 countries and employing approximately 100,000 people who represent over 140 nationalities, SLB supplies the industry's most comprehensive range of products and services, from exploration through production and integrated pore-to-pipeline solutions for hydrocarbon recovery that optimize reservoir performance. Visit www.slb.com for more information.
+
+Website
+slb.com
+Attachments
+JD-Data Scientist Intern .docx
+Download
+
+Application submitted
+
+You have already applied for this job position, please refer job applied page in your profile You have already applied to this job. Track progress from your job tracker.
+
+Download attached resume
+Job chat

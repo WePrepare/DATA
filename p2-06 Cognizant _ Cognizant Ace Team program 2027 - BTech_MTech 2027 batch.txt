@@ -1,0 +1,222 @@
+Cognizant | Cognizant Ace Team program 2027 - BTech/MTech 2027 batch
+
+Home
+Companies
+Jobs
+Profile
+Tracker
+Chat
+Survey
+Requests
+Calendar
+Notice
+Policy
+back to jobs
+
+Cognizant
+
+View company
+In Progress
+Cognizant Ace Team program 2027 - BTech/MTech 2027 batch
+Pan India
+Ace Frontier Engineer
+IT Services
+Full Time
+On Campus
+Female & Male
+2027
+Criteria
+Questions
+2,202
+Applicants
+
+Pipeline details unavailable
+
+₹12,00,000 – ₹18,00,000
+CTC
+
+Per Year
+
+Expired
+Apply by
+
+12 Aug '26 by 2:15 PM
+
+—
+Date of visit
+
+Last modified by kk_amal on Sep 2, 26, 12:57 PM and Created by R Maya on Aug 6, 26, 7:14 AM
+
+Notices
+Hiring Process
+1
+Application Screening
+Rejected
+Completed
+2
+Test
+Upcoming
+Completed
+3
+Technical Interview
+Upcoming
+On Going
+About the Job
+
+Please find the requirement from Cognizant
+
+Greetings from Cognizant!
+
+We're excited to open registrations for the Cognizant Ace Team program, our premier
+early-career engineering track, for the 2027 batch. This program brings together a select group of high-potential engineers to solve real-world enterprise challenges using AI-native technologies, agentic systems, and modern engineering practices.
+
+The role - Ace Frontier Engineer
+
+You'll work within a lean, high-impact Frontier pod: designing multi-agent systems, building RAG pipelines and knowledge platforms, deploying production-grade LLM applications and owning what your pod ships in production.
+
+Why Ace Team: given in the attachment (Don't miss attachments)
+
+Compensation
+
+The program hires at two levels, with your level decided by your performance in the assessments and interview:
+
+Senior Associate - Ace Frontier Engineer: INR 18 LPA
+
+Associate - Ace Frontier Engineer: INR 12 LPA
+Eligibility criteria
+
+Graduating in 2027 with a B.E/B.Tech/M.E/M.Tech degree (relevant experience in AI-enabled full-stack development is an added advantage).
+
+Consistent academic record with a minimum of 60% in X, XII, Diploma, UG and PG (CGPA-to-% conversion as per university norms). No standing arrears.
+
+Willingness to work from any Cognizant office location, shift and technology.
+
+Open to Indian nationals / OCIs currently residing in India.
+
+Registrations are open from August 04 - 10, 2026 until 11:59 pm IST. Click on the link below to register for the program.
+
+Register here:    https://app.joinsuperset.com/company/cognizant/Ace-Team-Program-2027.html
+Keep your resume (with a recent passport-size photograph) and academic documents ready. For the complete details on the role, required skills and necessary documents, kindly refer to the attached student brochure
+
+Note : Students from relevant branches as mentioned can apply, however, the final shortlisting of branches / disciplines and CGPA is at company's discretion.
+
+[ Final shortlist will be given by company ]
+
+Students who are eligible & interested should apply in following link and also through Haveloc on or before 8th August, 9 am
+
+Register here:    https://app.joinsuperset.com/company/cognizant/Ace-Team-Program-2027.html
+
+Note:
+
+The job location for this role is PAN India.
+
+Register carefully, as Cognizant allows only one application per student across all GenC roles. For instance, students who register for Frontier Engineer now cannot re-register for GenC Next, GenC Pro or other GenC roles for future hiring drives in 2026-27.
+
+Interviews are conducted in-person; you may be required to visit a Cognizant office / nodal college.
+
+If selected, you will join as a fresher (no prior work experience is considered) and will be onboarded as a Full-Time Employee only after successful completion of your degree.
+
+Candidates not selected in round 3 (Ace interview) will be automatically evaluated, within the same interview, for Cognizant’s GenC Next Programmer
+
+Analyst role (CTC 6.75 LPA) before their candidature is closed.
+
+Based on round 2 (technical assessment) performance, candidates may also be mapped for a direct GenC Next interview at a later stage.
+
+At any point in time, if the self-profile declared by the student during the
+
+registration process is found to be false or if the student is found to have indulged in any sort of malpractice at any stage, the application will be withdrawn.
+
+The final decision on the candidate screening, eligibility for assessment, interview and final selection will be at the sole discretion of Cognizant.
+
+The selected candidates will be subject to internal audit process. In case any observation is found to be inappropriate, it will lead to a withdrawal of the selection.
+
+For any program-related queries, please refer to the attached student brochure or reach out to your placement officer / coordinator
+
+Job Tags
+Engineering
+Job Role
+
+Ace Frontier Engineer
+
+Job & Internship Details
+
+JOB
+
+Start date
+—
+Min hires
+—
+Expected offers
+—
+
+INTERNSHIP
+
+Mode
+—
+Start date
+—
+Duration
+—
+Season
+—
+Skills Required
+Ai Enabled Development
+Full Stack Development
+Ai Llm
+Rag Pipelines
+Knowledge Bases
+Llms Embeddings
+Prompt Engineering
+Langchain
+Langgraph
+Autogen
+Ai Coding Assistants
+Github Copilot
+Claude
+Enterprise Search
+Context Engineering
+Knowledge Engineering
+Multi Agent Coordination
+Python
+Java
+Net
+JavaScript
+TypeScript
+React
+Angular
+Rest Apis
+SQL
+AWS
+Azure
+GCP
+Ci/cd Pipelines
+Containers
+Cloud Native Services
+Azure Ai Foundry
+Vertex Ai
+Ai Evaluation Ops
+Ai Quality Metrics
+Monitoring
+Cost Optimization
+Opentelemetry
+Agentops
+About Cognizant
+
+Cognizant helps companies modernize technology, reimagine processes and transform experiences so they stay ahead in a fast-changing world.
+
+Website
+cognizant.com
+Attachments
+Student Brochure_2027 Cognizant Ace Team program.pdf
+Download
+Cognizant more details.docx
+Download
+Naming Convention Guidelines 2026.pdf
+Download
+
+Application submitted
+
+You have already applied for this job position, please refer job applied page in your profile You have already applied to this job. Track progress from your job tracker.
+
+Download attached resume
+Job chat

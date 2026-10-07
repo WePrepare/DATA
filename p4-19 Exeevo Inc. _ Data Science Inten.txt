@@ -1,0 +1,137 @@
+Exeevo Inc. | Data Science Inten
+
+Home
+Companies
+Jobs
+Profile
+Tracker
+Chat
+Survey
+Requests
+Calendar
+Notice
+Policy
+back to jobs
+
+Exeevo Inc.
+
+View company
+Closed For Applications
+Data Science Inten
+Bangalore
+AI/ML Engineer Intern
+Intern Leads to Full Time
+On Campus
+Female & Male
+Criteria
+Questions
+342
+Applicants
+
+Pipeline details unavailable
+
+₹0 – ₹8,00,000
+CTC
+
+Per Year
+
+₹20,000
+Internship Stipend
+
+Per Month
+
+Expired
+Apply by
+
+12 Nov '25 by 7:00 PM
+
+—
+Date of visit
+
+Last modified by Ayush Kashyap on Nov 12, 25, 11:45 AM and Created by Ayush Kashyap on Nov 11, 25, 11:59 AM
+
+Notices
+Hiring Process
+1
+Technical Assessment
+Upcoming
+Yet To Start
+2
+Technical Interview
+Upcoming
+Yet To Start
+3
+Interview
+Upcoming
+Yet To Start
+4
+Manager Round
+Upcoming
+Yet To Start
+About the Job
+
+Exeevo is seeking a passionate and innovative Data Science Intern to join our AI & Data Science team. This role offers a unique opportunity to work on cutting-edge projects involving Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Model Context Protocol (MCP) servers within the Azure ecosystem. The intern will contribute to developing AI-driven solutions that enhance customer engagement and streamline operations for Life Sciences organizations. Collaborate with cross-functional teams to design and implement AI/ML models using Python. • Develop and fine-tune LLMs for specific use cases in the Life Sciences domain. • Implement RAG pipelines to improve information retrieval and response generation. • Integrate AI solutions within Azure services, including Azure Machine Learning and Azure Cognitive Services. • Work with MCP servers to manage model contexts and ensure efficient deployment. • Analyze model performance and iterate to enhance accuracy and efficiency
+
+Job Tags
+AI/ML Engineer Intern
+Job Role
+
+AI/ML Engineer Intern
+
+Job & Internship Details
+
+JOB
+
+Start date
+—
+Min hires
+—
+Expected offers
+—
+
+INTERNSHIP
+
+Mode
+location
+Start date
+—
+Duration
+6 months
+Season
+(JAN-JUNE)
+Skills Required
+Python
+Azure Machine Learning
+Azure Cognitive Services
+Large Language Models
+Retrieval Augmented Generation
+Model Context Protocol
+Ai/ml
+Ai Driven
+Data Science
+Tensorflow
+Pytorch
+Generative Ai
+Model Deployment
+Information Retrieval
+Cross Functional Teams
+Problem Solving
+Customer Engagement
+Life Sciences
+Model Fine Tuning
+Model Performance Analysis
+About Exeevo Inc.
+
+Exeevo is a global cloud solutions provider for life sciences companies to improve how they interact with customers across their organization to provide exceptional experiences that drive commercial objectives and improve patients’ lives.
+
+Website
+exeevo.com
+Attachments
+AI ML Engineer Intern_India (1).pdf
+Download
+
+Not eligible reason
+
+This job is not mapped to your current placement cycle id, please contact placement team. The apply-by date and time for this job have passed. For more details, please contact your placement team.
+
+Job chat
